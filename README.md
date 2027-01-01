@@ -38,8 +38,8 @@ Mantengo mi propio ecosistema de **Self-hosting** bajo la filosofía de soberan�
 
 > "Build for scale, automate for peace of mind."
 
-⏳ **Year Progress 2026**
-[■■■■■■■■■■■■■■■■■■■■■■■■■■■■■□]  99.94 %%
-*Last updated: 2026-12-31*
+⏳ **Year Progress 2027**
+[□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□]  0.05 %%
+*Last updated: 2027-01-01*
 
 ![](https://komarev.com/ghpvc/?username=joseph-sx&label=PROFILE+VIEWS)
